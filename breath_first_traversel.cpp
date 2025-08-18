@@ -37,3 +37,18 @@ int main()
     memset(vis,false ,sizeof(vis));
     breath_first(0);
 }
+//input format
+/*
+7 7
+0 1
+1 3
+1 4
+3 2
+4 6
+3 5
+4 5
+*/
+//output format
+/*
+0 1 3 4 2 5 6 
+*/
