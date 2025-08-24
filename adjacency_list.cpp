@@ -27,13 +27,32 @@ mat[b].push_back(a);
 }
 
 
+int q;
+cin>>q;
 
-for (int i = 0; i < mat[3].size(); i++)
-
+while(q--)
 {
+    vector<int>v;
+    int x;
+    cin>>x;
+   
+    if(mat[x].empty())cout<<"-1";
+    for (int i = 0; i < mat[x].size(); i++){
 
-cout << mat[3][i] << " ";
+   v.push_back(mat[x][i]);
+   sort(v.begin(),v.end(),greater<>());
+    }
+        
 
+
+for(int i=0;i<v.size();i++)
+{
+    cout<<v[i]<<" ";
+
+
+}
+
+cout<<endl;
 }
 
 return 0;
